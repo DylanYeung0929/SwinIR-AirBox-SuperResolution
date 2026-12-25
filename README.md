@@ -88,3 +88,9 @@ python3 4_src_baseline/main.py \
 - [全链路部署与演示操作手册](<2_docs/SwinIR 全链路部署与演示操作手册.md>)：模型转换、设备推理与实验演示的步骤。
 - [比赛报告源文件](2_docs/contest_report.tex)：项目报告的 LaTeX 源文件。
 - 仓库内的第三方 SwinIR 代码保留其原有说明与许可证；使用时请遵守相应上游许可。
+
+### 独立文档授权 / Independent documentation license
+
+仅本 `README.md` 中由 DylanYeung0929 有权授权的独立原创文字采用 [MITNC-1.1](LICENSE-MITNC-1.1)。该许可证不适用于第三方引用、代码、模型、数据、图片、其他文档或合作成果，也不改变任何上游许可。MITNC-1.1 是源代码可用许可证，不是 OSI 认可的开源许可证。
+
+Only independently authored text in this `README.md` that DylanYeung0929 has the right to license is offered under [MITNC-1.1](LICENSE-MITNC-1.1). Third-party quotations, code, models, data, images, other documents and jointly authored works retain their respective rights and licenses. MITNC-1.1 is source-available, not an OSI-approved open-source license.
